@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cardin Ia · Computer Science @ UC Berkeley</title>
+  <meta name="description" content="Cardin Ia is a Computer Science student at UC Berkeley who builds software people use: Cardly, Cold Mail, Animator and more. Open to Summer 2027 software engineering internships.">
+  <meta name="author" content="Cardin Ia">
+  <meta name="theme-color" content="#06080d">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://cardin-ia.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cardin-ia.github.io/">
+  <meta property="og:site_name" content="Cardin Ia">
+  <meta property="og:title" content="Cardin Ia · Computer Science @ UC Berkeley">
+  <meta property="og:description" content="I teach myself by building things people use. Projects, experience and contact for Cardin Ia, CS @ UC Berkeley.">
+  <meta property="og:image" content="https://cardin-ia.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The name Cardin Ia being built by multiplayer cursors, above the line Computer Science at UC Berkeley">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Geist+Mono:wght@400..600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+  <link rel="preload" as="image" href="assets/img/cardin.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    /* Decide before first paint whether the cursor crew will build the page,
+       so nothing flashes. The crew never runs with reduced motion on, and a
+       failsafe shows everything if the script never arrives. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js');
+      d.classList.add('js');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var off = /[?&]nobuild\b/.test(location.search);
+      try { off = off || localStorage.getItem('crew:off') === '1'; } catch (e) {}
+      if (!reduce && !off) {
+        d.classList.add('crew-pending');
+        setTimeout(function () { if (!window.__crewReady) d.classList.remove('crew-pending'); }, 3500);
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Cardin Ia",
+    "url": "https://cardin-ia.github.io/",
+    "image": "https://cardin-ia.github.io/assets/img/cardin.jpg",
+    "email": "mailto:cardin6112008@gmail.com",
+    "jobTitle": "Computer Science Student",
+    "description": "Computer Science student at UC Berkeley and Industry Relations Officer at the Computer Science Undergraduate Association.",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of California, Berkeley" },
+    "alumniOf": { "@type": "HighSchool", "name": "Clovis High School" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Berkeley", "addressRegion": "CA", "addressCountry": "US" },
+    "knowsAbout": ["Python", "JavaScript", "FastAPI", "SQL", "Web development", "Programming languages"],
+    "sameAs": ["https://www.linkedin.com/in/cardin-ia", "https://github.com/Cardin-Ia"]
+  }
+  </script>
+
+  <script src="js/crew.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.9 7 22l5-3 5 3-1.5-8.1"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5A3.5 3.5 0 0 1 15.5 11M12 13v4M9.5 17h5v4h-5zM8 21h8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3a6.5 6.5 0 0 1 3.5 5.7"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10z"/></symbol>
+    <symbol id="i-belt" viewBox="0 0 24 24"><path d="M3 9.5h18v4H3zM10 9.5h4v4h-4zM10.5 13.5l-2.5 7M13.5 13.5l2.5 7"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4M15.5 12h.01M18 14h.01"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-command" viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5"/><path d="M3.5 3.5v5h5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M5 3.5v15.2l4.2-3.9 2.9 5.7 2.6-1.3-2.8-5.6h5.8z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.1A9.8 9.8 0 0 1 12 5c5.5 0 9 7 9 7a16 16 0 0 1-2.6 3.4M6.6 6.6C4.2 8.2 3 12 3 12s3.5 7 9 7a9 9 0 0 0 4.4-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg__glow"></div>
+  <div class="bg__grid"></div>
+  <div class="bg__grid bg__grid--lit"></div>
+  <div class="bg__noise"></div>
+</div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="nav" data-nav>
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Cardin Ia, back to top">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M9 6.5v18.2l5-4.6 3.5 6.9 3.1-1.6-3.4-6.8h7z"/></svg>
+      </span>
+      <span class="brand__name">Cardin <span class="brand__surname">Ia</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <span class="nav__pill" aria-hidden="true"></span>
+    </nav>
+    <div class="nav__actions">
+      <button class="presence" type="button" data-replay hidden aria-label="Replay the build animation" data-cursor="replay the build ↻">
+        <span class="presence__faces" aria-hidden="true"></span>
+      </button>
+      <button class="nav__cmd" type="button" data-palette-open aria-label="Open the command menu" data-cursor="command menu">
+        <svg class="icon"><use href="#i-command"/></svg><span>K</span>
+      </button>
+      <a class="btn btn--gold btn--sm" href="assets/Cardin-Ia-Resume.pdf" target="_blank" rel="noopener" data-cursor="open PDF ↗">
+        <svg class="icon"><use href="#i-file"/></svg>Resume
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__links" aria-label="Sections">
+    <a href="#about"><span>01</span>About</a>
+    <a href="#work"><span>02</span>Projects</a>
+    <a href="#experience"><span>03</span>Experience</a>
+    <a href="#leadership"><span>04</span>Leadership</a>
+    <a href="#education"><span>05</span>Education</a>
+    <a href="#contact"><span>06</span>Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:cardin6112008@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email</a>
+    <a href="https://www.linkedin.com/in/cardin-ia" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+    <a href="https://github.com/Cardin-Ia" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>GitHub</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ─────────────────────────── Hero ─────────────────────────── -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="status" data-build>
+          <span class="status__dot" aria-hidden="true"></span>
+          Open to Summer 2027 SWE internships
+        </p>
+        <h1 class="hero__name" data-build="type" data-crew="cardin">Cardin <span class="hero__surname">Ia</span></h1>
+        <p class="hero__role" data-build="type">Computer Science <span class="hero__at">@</span> <span class="hero__school">UC Berkeley</span></p>
+        <p class="hero__lede" data-build>
+          I teach myself by building things people use: a free AP flashcard site now used at
+          <strong>10+ schools</strong>, a Gmail-synced tracker for the cold emails I send, and a small
+          programming language for animation.
+        </p>
+        <div class="hero__actions" data-build>
+          <a class="btn btn--gold btn--lg magnetic" href="#work">View my work<svg class="icon"><use href="#i-arrow-down"/></svg></a>
+          <a class="btn btn--ghost btn--lg magnetic" href="assets/Cardin-Ia-Resume.pdf" target="_blank" rel="noopener" data-cursor="open PDF ↗"><svg class="icon"><use href="#i-file"/></svg>Resume</a>
+          <span class="socials">
+            <a class="icon-btn" href="https://github.com/Cardin-Ia" target="_blank" rel="noopener" aria-label="GitHub profile" data-cursor="github ↗"><svg class="icon"><use href="#i-github"/></svg></a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/cardin-ia" target="_blank" rel="noopener" aria-label="LinkedIn profile" data-cursor="linkedin ↗"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+            <a class="icon-btn" href="mailto:cardin6112008@gmail.com" aria-label="Email Cardin" data-cursor="say hi ✉"><svg class="icon"><use href="#i-mail"/></svg></a>
+          </span>
+        </div>
+        <p class="hero__meta" data-build="fade">
+          <span><svg class="icon"><use href="#i-pin"/></svg>Berkeley, CA</span>
+          <span class="hero__meta-sep" aria-hidden="true"></span>
+          <span><svg class="icon"><use href="#i-clock"/></svg><time data-clock>Pacific Time</time></span>
+        </p>
+      </div>
+
+      <figure class="hero__figure">
+        <figcaption class="frame-label" data-build="fade" aria-hidden="true"><span>cardin.jpg</span><span>632 × 843</span></figcaption>
+        <div class="hero__photo" data-build data-crew="lambda" data-select data-tilt>
+          <picture>
+            <source srcset="assets/img/cardin.webp" type="image/webp">
+            <img src="assets/img/cardin.jpg" width="632" height="843" alt="Cardin Ia smiling and holding the Stone Soup Fresno Ambition Scholarship certificate" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <span class="hero__chip hero__chip--a" data-build><svg class="icon"><use href="#i-cap"/></svg>Valedictorian · #1 of 632</span>
+        <span class="hero__chip hero__chip--b" data-build><svg class="icon"><use href="#i-award"/></svg><span>Ambition Scholarship<small>Stone Soup Fresno</small></span></span>
+      </figure>
+    </div>
+
+    <div class="container">
+      <ul class="stats" aria-label="Highlights">
+        <li class="stat" data-build data-select>
+          <p class="stat__value"><span class="stat__num">#1</span><span class="stat__unit">of 632</span></p>
+          <p class="stat__label">Valedictorian, Clovis High School ’26</p>
+        </li>
+        <li class="stat" data-build data-select>
+          <p class="stat__value"><span class="stat__num"><span data-count="10">10</span>+</span><span class="stat__unit">schools</span></p>
+          <p class="stat__label">use Cardly, across 3 states</p>
+        </li>
+        <li class="stat" data-build data-select>
+          <p class="stat__value"><span class="stat__num"><span data-count="650">650</span>+</span><span class="stat__unit">families</span></p>
+          <p class="stat__label">served by our food drives each season</p>
+        </li>
+        <li class="stat" data-build data-select>
+          <p class="stat__value"><span class="stat__num"><span data-count="60">60</span>+</span><span class="stat__unit">members</span></p>
+          <p class="stat__label">in the investing club I founded</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>Python</span><i>✦</i><span>JavaScript</span><i>✦</i><span>FastAPI</span><i>✦</i><span>SQLite</span><i>✦</i><span>Cloudflare Workers</span><i>✦</i><span>GitHub Actions</span><i>✦</i><span>Java</span><i>✦</i><span>C</span><i>✦</i><span>SQL</span><i>✦</i><span>pytest</span><i>✦</i><span>REST APIs</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i>
+      <span>Python</span><i>✦</i><span>JavaScript</span><i>✦</i><span>FastAPI</span><i>✦</i><span>SQLite</span><i>✦</i><span>Cloudflare Workers</span><i>✦</i><span>GitHub Actions</span><i>✦</i><span>Java</span><i>✦</i><span>C</span><i>✦</i><span>SQL</span><i>✦</i><span>pytest</span><i>✦</i><span>REST APIs</span><i>✦</i><span>HTML &amp; CSS</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────── About ─────────────────────────── -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <header class="section__head">
+        <p class="eyebrow" data-build="fade"><span class="eyebrow__num">01</span>About</p>
+        <h2 class="section__title" id="about-title" data-build="type">Who I <em>am</em></h2>
+      </header>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="about__lead" data-build>
+            I’m a first-year Computer Science student at <strong>UC Berkeley</strong>, from Clovis, California.
+            I learn best by building, and most of what I make started as a problem that I, or someone around me, actually had.
+          </p>
+          <p data-build="fade">
+            Cardly began as the study sets I wrote to pass my own AP exams. I turned them into a free site for classmates,
+            word of mouth carried it to students at 10+ schools across three states, and I still maintain it. Since then
+            I’ve built a cold-email tracker backed by 200+ tests, a functional language that renders animations, and sites
+            for my investing club and my family’s business.
+          </p>
+          <p data-build="fade">
+            At Berkeley I’m an Industry Relations Officer for the <strong>Computer Science Undergraduate Association</strong>,
+            the school’s oldest and largest CS club. Before that, I graduated as valedictorian, first in a class of 632,
+            led my high school’s Interact Club, and taught karate as a black belt instructor.
+          </p>
+          <ul class="about__facts" data-build="fade" aria-label="Quick facts">
+            <li><svg class="icon"><use href="#i-pin"/></svg>Berkeley, CA</li>
+            <li><svg class="icon"><use href="#i-cap"/></svg>Class of 2030</li>
+            <li><svg class="icon"><use href="#i-belt"/></svg>Black belt</li>
+            <li><svg class="icon"><use href="#i-game"/></svg>Valorant IGL</li>
+          </ul>
+        </div>
+
+        <aside class="about__side" aria-label="Snapshot and toolbox">
+          <div class="code-window" data-build data-select>
+            <div class="code-window__bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="code-window__name">cardin.py</span>
+              <span class="code-window__lang">Python</span>
+            </div>
+            <div class="code-window__body">
+              <ol class="code-window__gutter" aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li></ol>
+<pre class="code" data-build="type" data-crew="cardin"><code><span class="t-k">class</span> <span class="t-c">Cardin</span>:
+    school   = <span class="t-s">"UC Berkeley"</span>
+    major    = <span class="t-s">"Computer Science"</span>
+    building = [<span class="t-s">"Cardly"</span>, <span class="t-s">"Cold Mail"</span>, <span class="t-s">"Animator"</span>]
+    seeking  = <span class="t-s">"SWE internship, summer 2027"</span>
+
+    <span class="t-k">def</span> <span class="t-f">off_the_clock</span>(<span class="t-p">self</span>):
+        <span class="t-k">return</span> [<span class="t-s">"karate"</span>, <span class="t-s">"valorant"</span>, <span class="t-s">"tennis"</span>]</code></pre>
+            </div>
+          </div>
+
+          <div class="toolbox" data-build data-select>
+            <h3 class="toolbox__title"><svg class="icon"><use href="#i-code"/></svg>Toolbox</h3>
+            <dl class="toolbox__list">
+              <div><dt>Languages</dt><dd><ul class="tags"><li>Python</li><li>JavaScript</li><li>Java</li><li>C</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></dd></div>
+              <div><dt>Frameworks &amp; data</dt><dd><ul class="tags"><li>FastAPI</li><li>SQLite</li><li>pytest</li><li>REST APIs</li></ul></dd></div>
+              <div><dt>Tools &amp; platforms</dt><dd><ul class="tags"><li>Git</li><li>GitHub Actions</li><li>GitHub Pages</li><li>Cloudflare Workers</li><li>Render</li><li>Google Sheets</li></ul></dd></div>
+              <div><dt>APIs I’ve used</dt><dd><ul class="tags"><li>Gmail API</li><li>Groq</li><li>Gemini</li><li>Workers AI</li></ul></dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── Projects ─────────────────────────── -->
+  <section class="section work" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <header class="section__head section__head--row">
+        <div>
+          <p class="eyebrow" data-build="fade"><span class="eyebrow__num">02</span>Projects</p>
+          <h2 class="section__title" id="work-title" data-build="type">What I’ve <em>built</em></h2>
+        </div>
+        <p class="section__lede" data-build="fade">Each one started as a problem I or someone around me had. They’re live, so try them.</p>
+      </header>
+
+      <div class="bento">
+
+        <article class="project project--feature span-7" data-build data-select>
+          <a class="project__shot" href="https://cardly.study" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="visit cardly.study ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>cardly.study</span></span>
+              <span class="browser__view browser__view--pan"><img src="assets/projects/cardly-tall.webp" width="1000" height="2000" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Cardly</h3>
+              <span class="badge badge--live"><span class="badge__dot"></span>Live · maintained</span>
+            </div>
+            <p class="project__desc">A free AP flashcard site built from the study sets I made to pass my own AP exams: unit-by-unit decks for all 40 AP courses, with exam countdowns and progress tracking.</p>
+            <ul class="project__stats">
+              <li><b><span data-count="10">10</span>+</b>schools</li>
+              <li><b>3</b>states</li>
+              <li><b><span data-count="292">292</span></b>decks</li>
+            </ul>
+            <ul class="project__points">
+              <li>Spread by word of mouth from my classmates at Clovis High to students at 10+ schools across 3 states.</li>
+              <li>Cardly AI, a study chatbot behind a Cloudflare Worker, with Groq, Gemini and Workers AI fallbacks.</li>
+            </ul>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cloudflare Workers</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://cardly.study" target="_blank" rel="noopener">cardly.study<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/Cardly" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--feature span-5" data-build data-select>
+          <a class="project__shot" href="https://github.com/Cardin-Ia/Cold-Mail" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="read the code ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>cold-email-tracker-demo</span></span>
+              <span class="browser__view"><img src="assets/projects/coldmail.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Cold Mail</h3>
+              <span class="badge"><span class="badge__dot badge__dot--blue"></span>CI passing</span>
+            </div>
+            <p class="project__desc">A tracker for the cold internship emails I send every day. It syncs Gmail read-only and flags replies, bounces and 7-day follow-ups.</p>
+            <ul class="project__stats">
+              <li><b><span data-count="200">200</span>+</b>pytest tests</li>
+              <li><b>7-day</b>follow-up rules</li>
+              <li><b>Read-only</b>Gmail access</li>
+            </ul>
+            <ul class="project__points">
+              <li>Status rules are pure functions, tested on GitHub Actions CI with Python 3.11 and 3.13.</li>
+              <li>Installs on an iPhone as a web app; the public Render demo only serves generated fake data.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>pytest</li><li>GitHub Actions</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://cold-email-tracker-demo.onrender.com" target="_blank" rel="noopener">Live demo<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/Cold-Mail" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project span-4" data-build data-select>
+          <a class="project__shot" href="https://cardin-ia.github.io/animator/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="try animator ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>cardin-ia.github.io/animator</span></span>
+              <span class="browser__view browser__view--cycle" data-cycle>
+                <img src="assets/projects/animator.webp" width="1200" height="750" alt="" loading="lazy" decoding="async" class="is-on">
+                <img data-src="assets/projects/animator-jellyfish.webp" width="1200" height="750" alt="" decoding="async">
+                <img data-src="assets/projects/animator-aurora.webp" width="1200" height="750" alt="" decoding="async">
+                <img data-src="assets/projects/animator-icarus.webp" width="1200" height="750" alt="" decoding="async">
+              </span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Animator</h3>
+              <span class="badge"><span class="badge__dot badge__dot--violet"></span>CS 61A-inspired</span>
+            </div>
+            <p class="project__desc">A functional language with a browser interpreter that renders time-based animations. Every drawing, like this glowing Cal logo, is written as code.</p>
+            <ul class="tags"><li>Custom language</li><li>Interpreter</li><li>Canvas</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://cardin-ia.github.io/animator/" target="_blank" rel="noopener">Try it<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/animator" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project span-4" data-build data-select>
+          <a class="project__shot" href="https://cardin-ia.github.io/MonkeyNotes/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="try monkeynotes ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>cardin-ia.github.io/MonkeyNotes</span></span>
+              <span class="browser__view"><img src="assets/projects/monkeynotes.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">MonkeyNotes</h3>
+              <span class="badge"><span class="badge__dot badge__dot--gold"></span>Typing game</span>
+            </div>
+            <p class="project__desc">Like Monkeytype, but for notes. It turns slides, notes files and lecture transcripts into slide-by-slide typing practice, paced like the lecturer.</p>
+            <ul class="tags"><li>HTML</li><li>JavaScript</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://cardin-ia.github.io/MonkeyNotes/" target="_blank" rel="noopener">Try it<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/MonkeyNotes" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project span-4" data-build data-select>
+          <a class="project__shot" href="https://chsfic.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="see the standings ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>chsfic.com</span></span>
+              <span class="browser__view"><img src="assets/projects/fic.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Future Investors Club Leaderboard</h3>
+            </div>
+            <p class="project__desc">Replaced the club’s whiteboard rankings with a live leaderboard for a California stock competition, pulling standings from a Google Sheet (CSV) and market news from RSS feeds. Used by all 60+ members.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Google Sheets</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://chsfic.com" target="_blank" rel="noopener">chsfic.com<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/Future-Investors-Club" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--wide span-8" data-build data-select>
+          <a class="project__shot" href="https://ecocleansurfacecare.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-cursor="visit the site ↗">
+            <span class="browser">
+              <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg>ecocleansurfacecare.com</span></span>
+              <span class="browser__view browser__view--pan"><img src="assets/projects/ecoclean-tall.webp" width="1000" height="2000" alt="" loading="lazy" decoding="async"></span>
+            </span>
+          </a>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Eco Clean Surface Care</h3>
+              <span class="badge badge--live"><span class="badge__dot"></span>Live business</span>
+            </div>
+            <p class="project__desc">I rebuilt my family’s carpet and tile cleaning business website from scratch, with updated services, photos and pricing.</p>
+            <ul class="project__points">
+              <li>Its booking form sends appointment requests straight to my father’s inbox, replacing a manual process.</li>
+            </ul>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project__links">
+              <a class="link-arrow" href="https://ecocleansurfacecare.com" target="_blank" rel="noopener">ecocleansurfacecare.com<svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="link-arrow link-arrow--muted" href="https://github.com/Cardin-Ia/Eco-Clean-Surface-Care" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </div>
+        </article>
+
+        <a class="project project--more span-4" href="https://github.com/Cardin-Ia" target="_blank" rel="noopener" data-build data-select data-cursor="github ↗">
+          <span class="more__icon"><svg class="icon"><use href="#i-github"/></svg></span>
+          <span class="more__title">Everything else is on GitHub</span>
+          <span class="more__text">Code, READMEs and what I’m building next.</span>
+          <span class="more__handle">@Cardin-Ia<svg class="icon"><use href="#i-arrow-up-right"/></svg></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── Experience ─────────────────────────── -->
+  <section class="section experience" id="experience" aria-labelledby="exp-title">
+    <div class="container split">
+      <header class="section__head split__aside">
+        <p class="eyebrow" data-build="fade"><span class="eyebrow__num">03</span>Experience</p>
+        <h2 class="section__title" id="exp-title" data-build="type">What I <em>do</em></h2>
+        <p class="section__lede" data-build="fade">Running events for Berkeley’s largest CS club, and keeping my family’s business online.</p>
+      </header>
+
+      <ol class="timeline" data-timeline>
+        <li class="role" data-build data-select>
+          <div class="role__head">
+            <span class="role__logo role__logo--csua" aria-hidden="true">CSUA</span>
+            <div class="role__heading">
+              <h3 class="role__title">Industry Relations Officer</h3>
+              <p class="role__org">Computer Science Undergraduate Association · UC Berkeley</p>
+            </div>
+            <p class="role__date"><time datetime="2026-09">Sep 2026</time> – Present</p>
+          </div>
+          <ul class="role__points">
+            <li>Help organize events for Berkeley’s oldest and largest CS club: tech talks, workshops, hackathons and the Startup Fair.</li>
+            <li>Cold-email companies such as GitHub and Intuit about sponsorships and events.</li>
+          </ul>
+          <ul class="tags"><li>Events</li><li>Sponsorships</li><li>Outreach</li></ul>
+        </li>
+        <li class="role" data-build data-select>
+          <div class="role__head">
+            <span class="role__logo role__logo--eco" aria-hidden="true">EC</span>
+            <div class="role__heading">
+              <h3 class="role__title">Operations &amp; Marketing Assistant</h3>
+              <p class="role__org">Eco Clean Surface Care · family carpet, tile and hard-surface cleaning · Clovis, CA</p>
+            </div>
+            <p class="role__date"><time datetime="2022-03">Mar 2022</time> – Present</p>
+          </div>
+          <ul class="role__points">
+            <li>Manage the business website and social media accounts, continuing remotely since starting at Berkeley.</li>
+            <li>Rebuilt the website from scratch, with a booking form that sends requests straight to my father’s inbox.</li>
+            <li>Managed online customer appointments and scheduling from 2022 to 2026, and helped on cleaning jobs on weekends.</li>
+          </ul>
+          <ul class="tags"><li>Web</li><li>Social media</li><li>Scheduling</li></ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── Leadership ─────────────────────────── -->
+  <section class="section leadership" id="leadership" aria-labelledby="lead-title">
+    <div class="container">
+      <header class="section__head section__head--row">
+        <div>
+          <p class="eyebrow" data-build="fade"><span class="eyebrow__num">04</span>Leadership &amp; service</p>
+          <h2 class="section__title" id="lead-title" data-build="type">What I’ve <em>done</em></h2>
+        </div>
+        <p class="section__lede" data-build="fade">Leading, teaching and serving, mostly back home in Clovis.</p>
+      </header>
+
+      <div class="lead-grid">
+        <article class="lead-card" data-build data-select>
+          <div class="lead-card__top">
+            <span class="lead-card__icon" style="--tone: #f25c9a"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <p class="lead-card__metric"><b><span data-count="650">650</span>+</b><span>families served<br>each season</span></p>
+          </div>
+          <h3 class="lead-card__title">President, Interact Club</h3>
+          <p class="lead-card__org">Rotary-sponsored · Clovis High School · 2022 – 2026</p>
+          <p class="lead-card__text">Organized Thanksgiving and winter food drives with the Rotary Club of Clovis. When both faculty advisors stepped down my senior year, I recruited three new ones and kept the club from disbanding.</p>
+        </article>
+        <article class="lead-card" data-build data-select>
+          <div class="lead-card__top">
+            <span class="lead-card__icon" style="--tone: #2bc48a"><svg class="icon"><use href="#i-trend"/></svg></span>
+            <p class="lead-card__metric"><b><span data-count="60">60</span>+</b><span>members<br>and counting</span></p>
+          </div>
+          <h3 class="lead-card__title">Founder &amp; President, Future Investors Club</h3>
+          <p class="lead-card__org">Clovis High School</p>
+          <p class="lead-card__text">Grew the club to 60+ members and led weekly lessons on investing and financial literacy, then built our live leaderboard for a California stock competition.</p>
+        </article>
+        <article class="lead-card" data-build data-select>
+          <div class="lead-card__top">
+            <span class="lead-card__icon" style="--tone: #fdb515"><svg class="icon"><use href="#i-belt"/></svg></span>
+            <p class="lead-card__metric"><b><span data-count="6">6</span> yrs</b><span>of training<br>before teaching</span></p>
+          </div>
+          <h3 class="lead-card__title">Black Belt Instructor, Karate</h3>
+          <p class="lead-card__org">Two classes a week</p>
+          <p class="lead-card__text">Taught two weekly classes, from young children to adults, after six years of training.</p>
+        </article>
+        <article class="lead-card" data-build data-select>
+          <div class="lead-card__top">
+            <span class="lead-card__icon" style="--tone: #5b8cff"><svg class="icon"><use href="#i-users"/></svg></span>
+            <p class="lead-card__metric"><b>3</b><span>ways I<br>give back</span></p>
+          </div>
+          <h3 class="lead-card__title">Volunteer, Coach &amp; AP Tutor</h3>
+          <p class="lead-card__org">Fresno PAL · Clovis Rotary</p>
+          <p class="lead-card__text">Fresno PAL volunteer and assistant basketball coach, Clovis Rotary volunteer, and AP tutor.</p>
+        </article>
+      </div>
+
+      <h3 class="subhead" data-build="type">Awards &amp; honors</h3>
+      <ul class="awards">
+        <li class="award" data-build data-select>
+          <span class="award__icon"><svg class="icon"><use href="#i-trophy"/></svg></span>
+          <p class="award__title">National First Place</p>
+          <p class="award__org">Electronic Security Association</p>
+        </li>
+        <li class="award" data-build data-select>
+          <span class="award__icon"><svg class="icon"><use href="#i-award"/></svg></span>
+          <p class="award__title">State Recipient</p>
+          <p class="award__org">California Alarm Association</p>
+        </li>
+        <li class="award" data-build data-select>
+          <span class="award__icon"><svg class="icon"><use href="#i-star"/></svg></span>
+          <p class="award__title"><span data-count="10">10</span> scholarships</p>
+          <p class="award__org">including the Stone Soup Fresno Ambition Scholarship</p>
+        </li>
+        <li class="award" data-build data-select>
+          <span class="award__icon"><svg class="icon"><use href="#i-cap"/></svg></span>
+          <p class="award__title">Valedictorian</p>
+          <p class="award__org">First of 632, Clovis High School</p>
+        </li>
+      </ul>
+
+      <div class="campus" data-build="fade">
+        <h3 class="campus__title">On campus</h3>
+        <ul class="campus__list">
+          <li><svg class="icon"><use href="#i-game"/></svg><span><b>Riot Games at Berkeley</b> · in-game leader, intramural Valorant team</span></li>
+          <li><svg class="icon"><use href="#i-users"/></svg><span><b>Khmer Student Association</b></span></li>
+          <li><svg class="icon"><use href="#i-spark"/></svg><span><b>Berkeley Tennis Club</b></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── Education ─────────────────────────── -->
+  <section class="section education" id="education" aria-labelledby="edu-title">
+    <div class="container">
+      <header class="section__head section__head--row">
+        <div>
+          <p class="eyebrow" data-build="fade"><span class="eyebrow__num">05</span>Education</p>
+          <h2 class="section__title" id="edu-title" data-build="type">Where I <em>study</em></h2>
+        </div>
+        <p class="section__lede" data-build="fade">From the Central Valley to the Bay, and next, an internship.</p>
+      </header>
+
+      <div class="journey" data-build data-select>
+        <ol class="journey__track" data-journey>
+          <li class="journey__stop" data-date="2022-03"><span class="journey__when">2022</span><span class="journey__what">Join Eco Clean and the Interact Club in Clovis</span></li>
+          <li class="journey__stop" data-date="2026-06"><span class="journey__when">2026</span><span class="journey__what">Graduate valedictorian, Clovis High</span></li>
+          <li class="journey__stop" data-date="2026-08"><span class="journey__when">Fall 2026</span><span class="journey__what">Start CS at UC Berkeley, join CSUA</span></li>
+          <li class="journey__stop journey__stop--goal" data-date="2027-06"><span class="journey__when">Summer 2027</span><span class="journey__what">SWE internship: your team?</span></li>
+          <li class="journey__stop" data-date="2030-05"><span class="journey__when">May 2030</span><span class="journey__what">B.A. Computer Science</span></li>
+        </ol>
+        <span class="journey__line" aria-hidden="true"><span class="journey__fill"></span><span class="journey__now"><span>you are here</span></span></span>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu edu--berkeley" data-build data-select>
+          <div class="edu__head">
+            <span class="edu__seal" aria-hidden="true">Cal</span>
+            <div>
+              <h3 class="edu__school">University of California, Berkeley</h3>
+              <p class="edu__degree">B.A. Computer Science · College of Computing, Data Science, and Society</p>
+            </div>
+          </div>
+          <p class="edu__meta"><span><svg class="icon"><use href="#i-cap"/></svg>Expected May 2030</span><span><svg class="icon"><use href="#i-pin"/></svg>Berkeley, CA</span></p>
+          <h4 class="edu__label">Coursework</h4>
+          <ul class="courses">
+            <li><b>CS 61A</b><span>Structure &amp; Interpretation of Computer Programs</span></li>
+            <li><b>CS 61B</b><span>Data Structures</span></li>
+            <li><b>CS 70</b><span>Discrete Mathematics &amp; Probability Theory</span></li>
+            <li><b>Math 54</b><span>Linear Algebra &amp; Differential Equations</span></li>
+            <li><b>Data C8</b><span>Foundations of Data Science</span></li>
+          </ul>
+        </article>
+        <article class="edu" data-build data-select>
+          <div class="edu__head">
+            <span class="edu__seal edu__seal--chs" aria-hidden="true">CHS</span>
+            <div>
+              <h3 class="edu__school">Clovis High School</h3>
+              <p class="edu__degree">Valedictorian · Class of 2026</p>
+            </div>
+          </div>
+          <p class="edu__meta"><span><svg class="icon"><use href="#i-pin"/></svg>Clovis, CA</span></p>
+          <dl class="edu__stats">
+            <div><dt>Class rank</dt><dd>#1<small> / 632</small></dd></div>
+            <div><dt>UC GPA</dt><dd>4.71</dd></div>
+            <div><dt>Weighted GPA</dt><dd>4.49</dd></div>
+            <div><dt>AP exams &amp; courses</dt><dd><span data-count="14">14</span></dd></div>
+          </dl>
+          <p class="edu__note">APs across history, social studies, government, the arts, world languages and STEM.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── Contact ─────────────────────────── -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="container contact__inner">
+      <p class="eyebrow eyebrow--center" data-build="fade"><span class="eyebrow__num">06</span>Contact</p>
+      <h2 class="contact__title" id="contact-title" data-build="type">Let’s build something <em>together.</em></h2>
+      <p class="contact__lede" data-build="fade">
+        I’m looking for a software engineering internship for summer 2027. If you’re hiring, building something
+        interesting, or want to talk about sponsoring a CSUA event, I’d love to hear from you.
+      </p>
+      <div class="email-card" data-build data-select data-gather>
+        <a class="email-card__link" href="mailto:cardin6112008@gmail.com" data-cursor="say hi ✉">
+          <svg class="icon"><use href="#i-mail"/></svg><span>cardin6112008@gmail.com</span>
+        </a>
+        <button class="email-card__copy" type="button" data-copy="cardin6112008@gmail.com" aria-label="Copy email address" data-cursor="copy">
+          <svg class="icon icon--copy"><use href="#i-copy"/></svg><svg class="icon icon--check"><use href="#i-check"/></svg>
+        </button>
+      </div>
+      <div class="contact__links" data-build>
+        <a class="btn btn--ghost magnetic" href="https://www.linkedin.com/in/cardin-ia" target="_blank" rel="noopener" data-cursor="linkedin ↗"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a class="btn btn--ghost magnetic" href="https://github.com/Cardin-Ia" target="_blank" rel="noopener" data-cursor="github ↗"><svg class="icon"><use href="#i-github"/></svg>GitHub</a>
+        <a class="btn btn--ghost magnetic" href="assets/Cardin-Ia-Resume.pdf" target="_blank" rel="noopener" data-cursor="open PDF ↗"><svg class="icon"><use href="#i-file"/></svg>Resume</a>
+      </div>
+      <p class="contact__meta" data-build="fade"><svg class="icon"><use href="#i-pin"/></svg>Berkeley, CA<span class="hero__meta-sep" aria-hidden="true"></span><svg class="icon"><use href="#i-clock"/></svg><time data-clock>Pacific Time</time></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__copy">© <span data-year>2026</span> Cardin Ia</p>
+    <p class="footer__built">Plain HTML, CSS and JavaScript, assembled live by a crew of cursors.</p>
+    <div class="footer__actions">
+      <button type="button" class="link-btn" data-replay-top><svg class="icon"><use href="#i-replay"/></svg>Replay the build</button>
+      <a class="link-btn" href="#top"><svg class="icon"><use href="#i-arrow-up"/></svg>Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<dialog class="palette" aria-label="Command menu">
+  <div class="palette__search">
+    <svg class="icon"><use href="#i-search"/></svg>
+    <input type="text" placeholder="Jump to a section, copy my email, open my resume…" aria-label="Search commands" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="palette-list">
+    <kbd>esc</kbd>
+  </div>
+  <div class="palette__list" id="palette-list" role="listbox" aria-label="Commands"></div>
+  <p class="palette__empty" hidden></p>
+  <div class="palette__foot">
+    <span><kbd>↑</kbd><kbd>↓</kbd> to move</span>
+    <span><kbd>↵</kbd> to run</span>
+    <span class="palette__tip">Tip: drag on the background to select layers</span>
+  </div>
+</dialog>
+
+</body>
+</html>
